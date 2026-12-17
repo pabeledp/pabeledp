@@ -2,13 +2,14 @@
 
 ```typescript
 const pabel = {
-  full name: "Abdul Mumin Pabel"
+  fullName: "Abdul Mumin Pabel",
   role: "Vibe Coder & Full-Stack AI Engineer",
   venture: "Founder @FramEmpire",
   location: "Uttara, Dhaka, Bangladesh 🇧🇩",
   mindset: "Prompt to Production • Building at the speed of thought",
   coreFocus: ["AI-Native Apps", "Next.js Systems", "Rapid Prototyping"]
 };
+
 ```
 
 ---
